@@ -1,17 +1,28 @@
 {
-  "name": "lamma-app",
+  "name": "lamma-chat-app",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "description": "Lamma: Arabic-first social text and voice rooms app (React + Express + SQLite).",
+  "engines": { "node": ">=22.5" },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "server": "node server/index.js",
+    "server:dev": "node --watch server/index.js",
+    "seed": "node server/db/seed.js",
+    "test": "node --test server/tests/api.test.js server/tests/time.test.js"
   },
   "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^0.400.0",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "lucide-react": "^0.400.0"
+    "react-dom": "^19.2.8"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.1.1",
